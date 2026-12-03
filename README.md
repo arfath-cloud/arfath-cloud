@@ -2,12 +2,11 @@
 <h1 align="center">Hi, I'm Arfath I 👋</h1>
 
 <h3 align="center">
-  Senior Data Engineer | Snowflake | Cloud Data Engineering | AI
+  Senior Data Engineer | Snowflake | Cloud Data Engineering
 </h3>
 
 <p align="center">
-  Building scalable data platforms, engineering reliable data pipelines,
-  and exploring intelligent solutions with AI.
+  Building scalable data platforms, engineering reliable data pipelines.
 </p>
 
 <p align="center">
@@ -27,7 +26,6 @@
 - ❄️ Working with Snowflake and enterprise data engineering concepts.
 - ☁️ Interested in cloud-based data platforms and AWS.
 - 🐍 Developing automation and data solutions using Python.
-- 🧠 Exploring Generative AI and AI-powered engineering tools.
 - 🚀 Passionate about building scalable, reliable and efficient data solutions.
 - 📚 Continuously learning and building practical technology projects.
 
@@ -49,12 +47,6 @@
 ### Cloud & Data Platforms
 - AWS
 - Snowflake
-
-### AI & Emerging Technologies
-- Generative AI
-- AI Engineering Tools
-- AI-assisted Development
-
 ---
 
 ## 🎯 Current Focus
@@ -62,7 +54,6 @@
 - Advanced Snowflake Data Engineering
 - Python automation and engineering
 - Cloud Data Engineering with AWS
-- Generative AI applications for Data Engineering
 - Building practical end-to-end technical projects
 
 ---
@@ -88,5 +79,5 @@ More technical projects will be added here as they are developed and published.
 ---
 
 <p align="center">
-  <i>Building today. Engineering tomorrow. Exploring the future of AI.</i>
+  <i>Building today. Engineering tomorrow.</i>
 </p>
